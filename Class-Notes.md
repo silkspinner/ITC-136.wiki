@@ -142,6 +142,6 @@ History for desktop install session-
 1. `sudo apt-get -f install`
 1. `history`
 
-Home work skip chptr 2, read chpt 3 and do review questions
+Home work skim chptr 2, read chpt 3 and do review questions
 
 
