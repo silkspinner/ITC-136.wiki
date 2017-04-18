@@ -71,8 +71,9 @@ Launch the Lili software and it will bring up the installer configuration screen
 
 **STEP 3** - Use the slider to assign the maximum persistence space of 4090mb by sliding all the way to the right.
 
+**STEP 4** - Review options, the default settings are usually fine. Choose the format option to wipe USB drive before installing.  Keep Enable launching LinuxLive option checked so you can launch VM while running Windows. 
 
-
+**STEP 5** - Click the lighting bolt when ready to begin the Linux install.
 
 Detailed documentation for Lili is available [here](http://www.linuxliveusb.com/en/help/guide)
 
