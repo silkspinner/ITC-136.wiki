@@ -75,7 +75,7 @@ Launch the Lili software and it will bring up the installer configuration screen
 
 **STEP 5** - Click the lighting bolt when ready to begin the Linux install.
 
-The installation will take a few minutes to complete.  When finished the USB stick is now ready 
+The installation will take a few minutes to complete.  When finished the USB stick is now ready to boot into a fresh Ubuntu OS.
 
 Detailed documentation for Lili is available [here](http://www.linuxliveusb.com/en/help/guide)
 
