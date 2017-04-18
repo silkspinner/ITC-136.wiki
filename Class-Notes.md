@@ -127,20 +127,20 @@ For Enlightenment: `Apt-get install e20`
 For KDE: `Apt-get install kubuntu-desktop`
 
 History for desktop install session-
-   1  apt-get install updates 
-   2  sudo add-apt-repository ppa:enlightenment-git/ppa 
-   3  apt-get update 
-   4  sudo apt-get install e20 
-   5  get-apt install update 
-   6  get-apt update 
-   7  shoami 
-   8  whoami 
-   9  apt-get update 
-  10  apt-get install kde-baseapps 
-  11  apt-get install kubuntu-desktop 
-  12  sudo dpkg -P unity-scope-gdrive account-plugin-google account-plugin-facebook 
-  13  sudo apt-get -f install 
-  14  history
+1. `apt-get install updates`
+1. `sudo add-apt-repository ppa:enlightenment-git/ppa`
+1. `apt-get update`
+1. `sudo apt-get install e20`
+1. `get-apt install update`
+1. `get-apt update`
+1. `shoami`
+1. `whoami`
+1. `apt-get update`
+1. `apt-get install kde-baseapps`
+1. `apt-get install kubuntu-desktop`
+1. `sudo dpkg -P unity-scope-gdrive account-plugin-google account-plugin-facebook`
+1. `sudo apt-get -f install`
+1. `history`
 
 Home work skip chptr 2, read chpt 3 and do review questions
 
