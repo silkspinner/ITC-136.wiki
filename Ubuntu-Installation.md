@@ -35,7 +35,7 @@ Select the type of network connection for this VM, we are using **Ext (Internet 
 
 ![Hyper-V configuration screen 1](https://github.com/silkspinner/ITC-136/blob/master/ubuntu-install/hyperv-vm-5.PNG)
 
-Leave the default option _Create a virtual hard disk_ selected. The default values for name and location can remain, but lower size value to 20GB which should be plenty for our purposes.  
+Leave the default option _Create a virtual hard disk_ selected. The default values for name and location can remain, but lower the size value to 20GB which should be plenty for our purposes.  
 
 ## STEP 6 - Choose the OS image to be used to create the VM
 
