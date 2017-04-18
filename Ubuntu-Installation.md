@@ -9,13 +9,21 @@ Run Hyper-V console
 
 ![Hyper-V configuration screen 1](https://github.com/silkspinner/ITC-136/blob/master/ubuntu-install/hyperv-vm-1.PNG)
 
+Check the box to "Store the virtual machine in a different location" and navigate to the directory
+where you want the VM to be created. In this example we are choosing the documents folder
+for the current user.
+
 ## STEP 2 - Choose the generation for the virtual machine.
 
 ![Hyper-V configuration screen 1](https://github.com/silkspinner/ITC-136/blob/master/ubuntu-install/hyperv-vm-2.PNG)
 
+For the purposes of our class we will choose Generation 1 for greater compatibility. In general, if you know it can support the OS you intend for your VM, Generation 2 is prefered as it supports more features. Additional information [here](https://technet.microsoft.com/windows-server-docs/compute/hyper-v/plan/should-i-create-a-generation-1-or-2-virtual-machine-in-hyper-v)
+
 ## STEP 3 - Assign the amount of memory to allocate.
 
 ![Hyper-V configuration screen 1](https://github.com/silkspinner/ITC-136/blob/master/ubuntu-install/hyperv-vm-3.PNG)
+
+Determine the amount of memory that will be assigned to this VM, in our case 4096mb.  Also disable the Dynamic Memory feature as we won't need to have the memory allocation managed by Hyper-V.  Detailed discussion about Dynamic Memory [here](https://technet.microsoft.com/en-us/library/ff817651(v=ws.10).aspx)  
 
 ## STEP 4 - Configure Networking.
 
