@@ -4,4 +4,6 @@
 
 [[Hyper-V Ubuntu VM setup]]
 
+[[Ubuntu Initial Launch]]
+
 [[Ubuntu USB install with Lili]]
