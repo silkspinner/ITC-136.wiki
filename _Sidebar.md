@@ -2,4 +2,4 @@
 
 [[Class Notes]]
 
-[[Ubuntu Installation]]
+[[Hyper-V Ubuntu VM setup]]
