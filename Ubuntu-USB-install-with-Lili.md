@@ -3,7 +3,7 @@
 
 This section describes how to install a bootable Ubuntu OS with data persistence on a USB thumb drive _**(10mb minimum size)**_.  
 
-* Download the Lili installer software, _**Linux Live USB Creator**_, from [here](http://www.linuxliveusb.com/en/download)
+* Download the Lili installer software, [_**Linux Live USB Creator**_](http://www.linuxliveusb.com/en/download)
 
 * Launch the Lili software and it will bring up the installer configuration screen.
 
