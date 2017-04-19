@@ -12,4 +12,5 @@ Instructor: Nicole.Bade@seattlecolleges.edu office:3175c
 * * 4/11 - What is OS & kernel, Linux history, package managers, embedded systems
 * * 4/13 - Linux alternate desktop installation lab: Enlightenment, KDE
 
-
+* [[Notes week 3]]
+* * 4/18 - Copyrights & Licensing, Group License lab, Tesla Video, some topics for balance of class
