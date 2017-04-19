@@ -42,7 +42,7 @@
 
 ## Keyboard Layout
 
-![Ubuntu startup - screen 1](https://github.com/silkspinner/ITC-136/blob/master/ubuntu-install/ubuntu_launch-7.PNG)
+![Ubuntu startup - screen 1](https://github.com/silkspinner/ITC-136/blob/master/ubuntu-install/ubuntu_launch-6.PNG)
 
 * Select system keyboard layout, the default **English(US)** selection will work for class purposes.
 
@@ -67,6 +67,6 @@
 
 ## Install Complete
 
-![Ubuntu startup - screen 1](https://github.com/silkspinner/ITC-136/blob/master/ubuntu-install/ubuntu_launch-7.PNG)
+![Ubuntu startup - screen 1](https://github.com/silkspinner/ITC-136/blob/master/ubuntu-install/ubuntu_launch-9.PNG)
 
 * If everything goes according to plan, we arrive here. Click the Restart Now button to launch the fully installed Ubuntu OS.
