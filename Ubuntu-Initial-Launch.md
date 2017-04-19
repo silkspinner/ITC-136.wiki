@@ -30,3 +30,43 @@
 
 * Last chance to bail before the install begins, click **Continue** to launch.
 
+***
+
+## Time Zone
+
+![Ubuntu startup - screen 1](https://github.com/silkspinner/ITC-136/blob/master/ubuntu-install/ubuntu_launch-5.PNG)
+
+* Select system time zone, the default **PST** selection is fine.
+
+***
+
+## Keyboard Layout
+
+![Ubuntu startup - screen 1](https://github.com/silkspinner/ITC-136/blob/master/ubuntu-install/ubuntu_launch-7.PNG)
+
+* Select system keyboard layout, the default **English(US)** selection will work for class purposes.
+
+
+***
+
+## Establish IDs
+
+![Ubuntu startup - screen 1](https://github.com/silkspinner/ITC-136/blob/master/ubuntu-install/ubuntu_launch-7.PNG)
+
+* Enter arbitrary name, computer name and Admin ID credentials.
+
+***
+
+## Contemplate squirrels 
+
+![Ubuntu startup - screen 1](https://github.com/silkspinner/ITC-136/blob/master/ubuntu-install/ubuntu_launch-8.PNG)
+
+* Take a break while Ubuntu files are installed and configured.
+
+***
+
+## Install Complete
+
+![Ubuntu startup - screen 1](https://github.com/silkspinner/ITC-136/blob/master/ubuntu-install/ubuntu_launch-7.PNG)
+
+* If everything goes according to plan, we arrive here. Click the Restart Now button to launch the fully installed Ubuntu OS.
