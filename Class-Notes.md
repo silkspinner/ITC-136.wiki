@@ -4,13 +4,13 @@ Instructor: Nicole.Bade@seattlecolleges.edu office:3175c
 
 ***
 
-* [[Notes week 1]]
-* * 4/4 - Class synopsis, PuTTY setup, basic Linux commands
-* * 4/6 - Computer languages, Markup languages, Github Markdown, Ubuntu install lab
+ [[Notes week 1]]
+ * 4/4 - Class synopsis, PuTTY setup, basic Linux commands
+ * 4/6 - Computer languages, Markup languages, Github Markdown, Ubuntu install lab
 
-* [[Notes week 2]]
-* * 4/11 - What is OS & kernel, Linux history, package managers, embedded systems
-* * 4/13 - Linux alternate desktop installation lab: Enlightenment, KDE
+ [[Notes week 2]]
+ * 4/11 - What is OS & kernel, Linux history, package managers, embedded systems
+ * 4/13 - Linux alternate desktop installation lab: Enlightenment, KDE
 
-* [[Notes week 3]]
-* * 4/18 - Copyrights & Licensing, Group License lab, Tesla Video, some topics for balance of class
+ [[Notes week 3]]
+ * 4/18 - Copyrights & Licensing, Group License lab, Tesla Video, some topics for balance of class
