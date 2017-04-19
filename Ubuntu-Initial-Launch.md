@@ -4,7 +4,7 @@
 
 ![Ubuntu startup - screen 1](https://github.com/silkspinner/ITC-136/blob/master/ubuntu-install/ubuntu_launch-1.PNG)
 
-* Choose your language preference, then click the **Install Ubuntu** button to begin.
+* Confirm your language preference, then click the **Install Ubuntu** button to begin.
 
 ***
 
