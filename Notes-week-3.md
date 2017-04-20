@@ -71,10 +71,13 @@ LibreOffice
 
 
 **ls /** - List files in root directory
+
 **ls -l** - List files in current directory with details
 
 file permissions
-first char is file type *=file, l=link, d=dir
-rwx read/write/execute for owner, group, everyone
+
+```first char is file type *=file, l=link, d=dir
+
+```rwx read/write/execute for owner, group, everyone
  
-**chmod (new permissions)** - to change file permissions chmod 777 gives full permissions
+```chmod (new permissions)** - to change file permissions chmod 777 gives full permissions
