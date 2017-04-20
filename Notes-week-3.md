@@ -76,7 +76,7 @@ LibreOffice
 
 file permissions -
 
-first char is file type =file, l=link, d=dir
+```first char is file type =file, l=link, d=dir
 
 rwx read/write/execute for owner, group, everyone
  
