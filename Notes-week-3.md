@@ -34,13 +34,15 @@ Command line work today, booting KDE
 
 ******```| more```****** - paginates long output
 
-******```| less```****** - paginates long output better than more
+******```| less```****** - paginates long output better than more, arrow & page keys for navigating, "/" to search then "n" for next
 
 ******Kill (PID)****** - Kills a process by PID (Firefox PIDs, 3053, 3169)
 
 ******top****** - shows resource consumption in total and by process
 
 ******lsof****** - Lists open files
+
+******```pstree```****** - tree view of process
 
 ******```ps```****** - viewing processes
 
@@ -58,5 +60,6 @@ PS output field definitions
 * ******START****** = Time process started
 * ******TIME****** = Processor time consumed
 * ******COMMAND****** = Name of the process
+
 
  
