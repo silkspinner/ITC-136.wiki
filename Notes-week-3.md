@@ -42,6 +42,10 @@ Command line work today, booting KDE
 
 ******lsof****** - Lists open files
 
+******whereis (processname)****** - shows the file locations for the processes related files, starting with the execuatble
+
+******lsof****** - Lists open files
+ 
 ******```pstree```****** - tree view of process
 
 ******```ps```****** - viewing processes
@@ -61,5 +65,18 @@ PS output field definitions
 * ******TIME****** = Processor time consumed
 * ******COMMAND****** = Name of the process
 
+LibreOffice
+* Writer = Word
+* Calc = Excel
+* Base = Access
+* Impress = Powerpoint
 
+
+**ls /** - List files in root directory
+**ls -l** - List files in current directory with details
+
+file permissions
+first char is file type *=file, l=link, d=dir
+rwx read/write/execute for owner, group, everyone
  
+**chmod (new permissions)** - to change file permissions chmod 777 gives full permissions
