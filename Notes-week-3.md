@@ -80,4 +80,4 @@ file permissions
 
 ```rwx read/write/execute for owner, group, everyone
  
-```chmod (new permissions)** - to change file permissions chmod 777 gives full permissions
+```chmod (new permissions) - to change file permissions chmod 777 gives full permissions
