@@ -25,3 +25,38 @@ What other topics will we cover in class -
 * Eclipse
 * Authentication/ system logs - grep/filtering
 * Linux version of Active Directory, GNOME or LDAP
+
+### Thursday 4/20
+
+Command line work today, booting KDE
+
+******```ps```****** - viewing processes
+
+******```ps aux```****** - view all processes
+
+******```|```****** - pipes commands together
+
+******```| more```****** - paginates long output
+
+******```| less```****** - paginates long output better than more
+
+******Kill (PID)****** - Kills a process by PID (Firefox PIDs, 3053, 3169)
+
+******top****** - shows resource consumption in total and by process
+
+******lsof****** - Lists open files
+
+PS output field definitions
+
+* ******PID****** = Process ID
+* ******%CPU****** = CPU usage % for each process
+* ******VSZ****** = 
+* ******RSS****** = 
+* ******%MEM****** = Memory usage % for each process
+* ******TTY****** - Teletype - shows if process is using TTY
+* ******STAT****** = 
+* ******START****** = Time process started
+* ******TIME****** = Processor time consumed
+* ******COMMAND****** = Name of the process
+
+ 
