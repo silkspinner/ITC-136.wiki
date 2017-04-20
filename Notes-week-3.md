@@ -76,8 +76,8 @@ LibreOffice
 
 file permissions -
 
-```first char is file type =file, l=link, d=dir
+first char is file type =file, l=link, d=dir
 
-```rwx read/write/execute for owner, group, everyone
+rwx read/write/execute for owner, group, everyone
  
-```chmod (new permissions) - to change file permissions chmod 777 gives full permissions
+chmod (new permissions) - to change file permissions chmod 777 gives full permissions
