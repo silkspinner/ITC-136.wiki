@@ -74,9 +74,9 @@ LibreOffice
 
 **ls -l** - List files in current directory with details
 
-file permissions
+file permissions -
 
-```first char is file type *=file, l=link, d=dir
+```first char is file type =file, l=link, d=dir
 
 ```rwx read/write/execute for owner, group, everyone
  
