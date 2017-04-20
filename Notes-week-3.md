@@ -30,10 +30,6 @@ What other topics will we cover in class -
 
 Command line work today, booting KDE
 
-******```ps```****** - viewing processes
-
-******```ps aux```****** - view all processes
-
 ******```|```****** - pipes commands together
 
 ******```| more```****** - paginates long output
@@ -45,6 +41,10 @@ Command line work today, booting KDE
 ******top****** - shows resource consumption in total and by process
 
 ******lsof****** - Lists open files
+
+******```ps```****** - viewing processes
+
+******```ps aux```****** - view all processes
 
 PS output field definitions
 
