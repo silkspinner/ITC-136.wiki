@@ -8,4 +8,4 @@
 
 [[Ubuntu USB install with Lili]]
 
-[[MIT License]]
+[[MIT Software License]]
