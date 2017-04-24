@@ -7,3 +7,5 @@
 [[Ubuntu Initial Launch]]
 
 [[Ubuntu USB install with Lili]]
+
+[[MIT License]]
