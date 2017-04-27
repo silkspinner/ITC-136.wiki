@@ -39,11 +39,11 @@ Watch Git videos before Thursday
 
 Github for Noobs videos - oh joy!
 
-Git isnt the same as GitHub
+Git isn't the same as GitHub, Git is VCS server software GitHub uses Git to provide central cloud repo site with dec social networking
 
 gitignore.io website to create gitignore content for various OSs, Apps and Stacks
 
-A pullrequest is used to merge a branch into the master codeline, it allows an easy roll-back if the merge doesnt work out.
+A pullrequest is used to request the merge of a branch into the master codeline, it allows an easy roll-back if the merge doesnt work out.
 
 .git directory contains git metadata for this repo
 
