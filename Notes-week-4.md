@@ -49,19 +49,19 @@ A pullrequest is used to merge a branch into the master codeline, it allows an e
 
 ###git configuration
 
-`git config --global user.email "rleenims@gmail.com"
+`git config --global user.email "rleenims@gmail.com"`
 
 `git config --global user.name "silkspinner"`
 
-history >> firstconfig.history
+`history >> firstconfig.history`
 
-git add firstconfig.history
+`git add firstconfig.history`
 
-git status
+`git status`
 
-git commit -m "initial revision of bash history file to be used for automating process"
+`git commit -m "initial revision of bash history file to be used for automating process"`
 
-git push origin master`
+`git push origin master`
 
 
 
