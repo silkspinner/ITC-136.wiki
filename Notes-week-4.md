@@ -47,11 +47,22 @@ A pullrequest is used to merge a branch into the master codeline, it allows an e
 
 .git directory contains git metadata for this repo
 
-git configuration
+###git configuration
 
-`git config --global user.email "rleenims@gmail.com"`
+`git config --global user.email "rleenims@gmail.com"
 
 `git config --global user.name "silkspinner"`
+
+history >> firstconfig.history
+
+git add firstconfig.history
+
+git status
+
+git commit -m "initial revision of bash history file to be used for automating process"
+
+git push origin master`
+
 
 
 
