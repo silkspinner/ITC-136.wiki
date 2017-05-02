@@ -8,4 +8,4 @@ Version Control Systems
 * Simplifies reverting to a previous version of code
 * Manages 
 
-Configuring SSH Server
+[[Configuring SSH Server]]
