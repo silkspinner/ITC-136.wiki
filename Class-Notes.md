@@ -17,9 +17,9 @@ Instructor: Nicole.Bade@seattlecolleges.edu office:3175c
  * 4/20 - Linux commandline, pipes, more|less, vi
 
  [[Notes week 4]]
- * 4/25 - Protocols, Package managers, 
- * 4/27 - 
+ * 4/25 - Protocols, Package managers, Programming Languages
+ * 4/27 - Git tutorial video, install & configure git, upload history to repo 
 
 [[Notes week 5]]
- * 5/2 - 
+ * 5/2 - Version Control Systems in general, Git lab, install & configure SSH and test with PuTTY
  * 5/9 - 
