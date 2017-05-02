@@ -14,7 +14,7 @@ Instructor: Nicole.Bade@seattlecolleges.edu office:3175c
 
  [[Notes week 3]]
  * 4/18 - Copyrights & Licensing, Group License lab, Tesla Video, some topics for balance of class
- * 4/20 - 
+ * 4/20 - Linux commandline, pipes, more|less, vi
 
  [[Notes week 4]]
  * 4/25 - 
