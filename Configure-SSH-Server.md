@@ -21,3 +21,9 @@ To restart ssh after configuration changes
 To check status of ssh service
 `systemctl status sshd`
 
+Add a new user for SSH
+
+`sudo su`
+
+user:public-user
+pw:public
