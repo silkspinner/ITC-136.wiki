@@ -9,3 +9,5 @@
 [[Ubuntu USB install with Lili]]
 
 [[MIT Software License]]
+
+[[Configure SSH Server]]
