@@ -17,7 +17,7 @@ Instructor: Nicole.Bade@seattlecolleges.edu office:3175c
  * 4/20 - Linux commandline, pipes, more|less, vi
 
  [[Notes week 4]]
- * 4/25 - 
+ * 4/25 - Protocols, Package managers, 
  * 4/27 - 
 
 [[Notes week 5]]
