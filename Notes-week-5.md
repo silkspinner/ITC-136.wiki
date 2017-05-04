@@ -12,12 +12,13 @@ Version Control Systems
 
 **Thursday 5/4
 
-Group Project
-User info1 - hoang user=hoang, pw=password1
+***Group Project
 
-User info2 - chris user=user2, pw=password2
+User info1 - hoang user=**hoang**, pw=**password1**
 
-User info3 - hoang user=hoang, pw=password3
+User info2 - chris user=**user2**, pw=**password2**
+
+User info3 - deklin user=, pw=
 
 ![Login1 for Hoang](https://github.com/silkspinner/ITC-136/blob/master/login1.PNG)
 
