@@ -29,3 +29,9 @@ User1 - pw=passuser1
 The command `su - user1` will change to the user1 credentials
 
 The command `sudo -l` will list the privileges for current user 
+
+To reset password
+
+1) become root
+
+2) command is `password`
