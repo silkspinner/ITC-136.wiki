@@ -22,4 +22,4 @@ Instructor: Nicole.Bade@seattlecolleges.edu office:3175c
 
 [[Notes week 5]]
  * 5/2 - Version Control Systems in general, Git lab, install & configure SSH and test with PuTTY
- * 5/9 - 
+ * 5/4 - Adding Users, suders file, passwd file, Group Project shared users
