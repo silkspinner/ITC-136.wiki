@@ -35,3 +35,12 @@ To reset password
 1) become root
 
 2) command is `password`
+
+Group Project creating user accounts and connecting via SSH
+
+Phil
+
+Hoang
+
+Daklon - 172.31.83.133 rikki password2
+
