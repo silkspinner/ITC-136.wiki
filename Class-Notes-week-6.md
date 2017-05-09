@@ -5,7 +5,7 @@ Domain Name Service
 
 "phonebook" of machinename with IPaddress
 
-##Users
+## Users
 
 All things users
 
@@ -39,7 +39,7 @@ IETF  Internet Engineering Task Force oversees LDAP
 
 LDAP RFC - (Request For Comments) defines LDAP standard
 
-##Groups
+## Groups
 
 Groups make it easier to manage permissions
 
