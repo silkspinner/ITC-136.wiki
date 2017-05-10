@@ -1,5 +1,16 @@
 ## How to add and manage users in Ubuntu
 
+### Adding a user in Ubuntu
+
+Since Ubuntu is a derivation of the Debian version of Linux you can take advantage of the adduser command.  The adduser command is a Perl script that wraps the standard Linux useradd and provides some helpful assistance in creating users.
+
+Of course to add users you will need to have root privileges. Then to add a normal user "shakti" in Ubuntu, including a /home directory, simply use this command-
+`#adduser -m shakti`
+
+The same thing can be accomplished using the standard Linux useradd command like this-
+`#useradd shakti `
+
+
 the command visudo allows edit of the etc/sudoers file
 
 etc/sudoers controls which users can have root level access
@@ -34,7 +45,7 @@ To reset password
 
 1) become root
 
-2) command is `password`
+2) command is `passwd`
 
 Group Project creating user accounts and connecting via SSH
 
