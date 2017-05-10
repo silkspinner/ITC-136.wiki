@@ -42,7 +42,7 @@ The file **/etc/passwd** contains all the users on the system
 
 ***More info*** `#apropos passwd` (another general "man" search technique)
 
-The file /etc/shadow (hidden) contains password info and optionally aging information
+The file `/etc/shadow` (hidden) contains encrypted passwords and optionally password aging information.
 
 **(user):(encrypted password):(date of last pw change):(minimum pw age):(maximum pw age):(pw warning period):(pw inactivity period):(acct exp date):(reserved field)**
 
@@ -50,9 +50,7 @@ The command `su - user1` will change to the user1 credentials
 
 The command `sudo -l` will list the privileges for current user 
 
-To reset password
-
-become root, command is `passwd`
+To reset password, become root, then command is `passwd`
 
 Once you have established an account on the remote machine, you will need to have an SSH terminal emulator client.
 
