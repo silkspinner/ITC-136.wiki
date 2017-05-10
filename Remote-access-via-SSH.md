@@ -34,7 +34,9 @@ Under User privilege section assign user privileges
 
 ***EXAMPLE:*** `user1 ALL=(root, bin, silkspinner: admin, wheel) /bin/kill, /bin/systemctl`
 
-The file **/etc/passwd** contains all the users on the system
+The file **/etc/passwd** contains all the users on the system.
+
+### /etc/passwd format
 
 **(user):(optional encrypted password):(User ID):(Group ID):(comments):(home dir):(login shell)**
 
@@ -43,6 +45,8 @@ The file **/etc/passwd** contains all the users on the system
 ***More info*** `#apropos passwd` (another general "man" search technique)
 
 The file `/etc/shadow` (hidden) contains encrypted passwords and optionally password aging information.
+
+### /etc/shadow format
 
 **(user):(encrypted password):(date of last pw change):(minimum pw age):(maximum pw age):(pw warning period):(pw inactivity period):(acct exp date):(reserved field)**
 
