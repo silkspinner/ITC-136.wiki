@@ -14,7 +14,7 @@ The same thing can be accomplished using the standard Linux useradd command like
 
 ### Setting user privileges
 
-the command visudo allows edit of the etc/sudoers file
+the command visudo allows edit of the **/etc/sudoers** file
 
 etc/sudoers controls which users can have root level access
 
