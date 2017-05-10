@@ -10,7 +10,7 @@ If you are operating on a Windows OS, a popular and free SSH client is PuTTY.  I
 
 Once installed, launch the PuTTY executable and you will be presented with the initial configuration screen.
 
-![](https://github.com/silkspinner/ITC-136/blob/master/images/PuTTY.PNG.png)
+![](https://github.com/silkspinner/ITC-136/blob/master/images/PuTTY.PNG)
 
 ### Group Project - creating user accounts and connecting via SSH
 
