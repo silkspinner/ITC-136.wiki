@@ -4,10 +4,12 @@
 
 Since Ubuntu is a derivation of the Debian version of Linux you can take advantage of the adduser command.  The adduser command is a Perl script that wraps the standard Linux _useradd_ and provides some helpful assistance in creating users.
 
-Of course to add users you will need to have root privileges. To add a normal user "shakti" in Ubuntu, including a /home/shakti directory, simply use this command-
+Of course to add users you will need to have root privileges. To add a normal user "shakti" in Ubuntu, including a /home/shakti directory, simply use this command:
+
 `#adduser -m shakti`
 
-The same thing can be accomplished using the standard Linux useradd command like this-
+The same thing can be accomplished using the standard Linux useradd command like this:
+
 `#useradd shakti `
 
 
