@@ -12,7 +12,7 @@ Version Control Systems
 
 ## Thursday 5/4
 
-See [[]] for today's notes.
+See [[Adding Users in Ubuntu]] for today's notes.
 
 ### Group Project
 
