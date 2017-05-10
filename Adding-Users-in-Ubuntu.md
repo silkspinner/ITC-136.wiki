@@ -26,7 +26,7 @@ Under User privilege section assign user privileges
 
 ***EXAMPLE:*** `user1 ALL=(root, bin, silkspinner: admin, wheel) /bin/kill, /bin/systemctl`
 
-The file /etc/passwd contains all the users on the system
+The file **/etc/passwd** contains all the users on the system
 
 **(user):(optional encrypted password):(User ID):(Group ID):(comments):(home dir):(login shell)**
 
