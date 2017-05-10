@@ -6,11 +6,11 @@ Since Ubuntu is a derivation of the Debian version of Linux you can take advanta
 
 Of course to add users you will need to have root privileges. To add a normal user "shakti" in Ubuntu, including a /home/shakti directory, simply use this command:
 
-`#adduser -m shakti`
+`#adduser shakti`
 
 The same thing can be accomplished using the standard Linux useradd command like this:
 
-`#useradd shakti `
+`#useradd -m shakti`
 
 
 the command visudo allows edit of the etc/sudoers file
