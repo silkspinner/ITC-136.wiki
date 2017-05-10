@@ -1,13 +1,12 @@
-
+## Tuesday 5/9
 
 DNS uses machinename
+
 Domain Name Service
 
 "phonebook" of machinename with IPaddress
 
 ## Users
-
-All things users
 
 adduser is only on Debian derived Linux versions, a Perl script that wraps the standard system useradd command
 
@@ -47,7 +46,8 @@ There exist two different group creation and managment philosophies
 
 *Project - Users are grouped by what they are working on, their projects
 
-*User - Users should be able to control their own filespace. Every user gets their own group when created, and can add or subtract users from that group.
+*User - Users should be able to control their own filespace. Every user gets their own group when created, and can add or subtract users from that group. Ubuntu uses User philosophy for groups.
+
 
 
 
