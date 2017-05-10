@@ -11,19 +11,16 @@ Investigate contents
 `ls -ltra`
 
 Edit the ssh daemon configuration file using the newly installed vim editor
-'vim sshd_config '
+`vim sshd_config`
 
-  diff sshd_config sshd_config.orig
+To compare files `diff file1 file2`
 
 To restart ssh after configuration changes
+
 `systemctl restart sshd`
 
 To check status of ssh service
+
 `systemctl status sshd`
 
-Add a new user for SSH
 
-`sudo su`
-
-user:public-user
-pw:public
