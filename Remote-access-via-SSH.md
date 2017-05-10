@@ -22,9 +22,9 @@ The same thing can be accomplished using the standard Linux useradd command like
 
 ### Setting user privileges
 
-the command visudo allows edit of the **/etc/sudoers** file
+The command `visudo` allows edit of the `/etc/sudoers` file
 
-**/etc/sudoers** controls which users can have root level access
+The **sudoers** file controls, among other things, user permissions for all users on that system.
 
 `#sudo su`
 
