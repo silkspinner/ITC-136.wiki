@@ -49,7 +49,4 @@ The command `sudo -l` will list the privileges for current user
 
 To reset password, become root, then command is `passwd`
 
-## Launch SSH Client
-
-* ### Once you have established an account on the remote machine, launch your SSH terminal emulator software.
 
