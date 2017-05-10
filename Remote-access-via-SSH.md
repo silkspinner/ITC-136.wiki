@@ -1,4 +1,4 @@
-# Remote access to a Linux system via SSH (Secure Shell)
+# Remote access to a Linux system via SSH
 
 ![](https://github.com/silkspinner/ITC-136/blob/master/images/asr33.png)
 
