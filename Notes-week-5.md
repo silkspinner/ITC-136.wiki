@@ -1,4 +1,4 @@
-**Tuesday 5/2
+## Tuesday 5/2
 
 Git tutorial changes to Hello-World version.
 
@@ -10,15 +10,15 @@ Version Control Systems
 
 [[Configuring SSH Server]]
 
-**Thursday 5/4
+## Thursday 5/4
 
-***Group Project
+### Group Project
 
 User info1 - hoang user=**hoang**, pw=**password1**
 
 User info2 - chris user=**user2**, pw=**password2**
 
-User info3 - deklin user=, pw=
+User info3 - daklin IP=172.31.83.133, user=**rikki**, pw=**password2**
 
 ![Login1 for Hoang](https://github.com/silkspinner/ITC-136/blob/master/login1.PNG)
 
