@@ -8,7 +8,7 @@ Version Control Systems
 * Simplifies reverting to a previous version of code
 * Manages 
 
-[[Configuring SSH Server]]
+[[Configure SSH Server]]
 
 ## Thursday 5/4
 
