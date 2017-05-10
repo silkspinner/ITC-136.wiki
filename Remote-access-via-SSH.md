@@ -4,7 +4,7 @@
 
 If you are not lucky enough to have a truly awesome remote access device like the classic ASR33 teletype, then you will have to settle for a terminal emulator. The SSH (Secure Shell) protocol provides a secure, encrypted method of communicating with a remote system.
 
-If you are operating on a Windows OS, a popular and free SSH client is PuTTY.  It is not installed on Windows by default, but it is free and can downloaded here - (PuTTY Download)[https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html]
+If you are operating on a Windows OS, a popular and free SSH client is PuTTY.  It is not installed on Windows by default, but it is free and can downloaded here - [PuTTY Download](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
 Group Project creating user accounts and connecting via SSH
 
