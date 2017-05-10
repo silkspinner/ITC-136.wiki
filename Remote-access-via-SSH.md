@@ -12,6 +12,16 @@ Once installed, launch the PuTTY executable and you will be presented with the i
 
 ![](https://github.com/silkspinner/ITC-136/blob/master/images/PuTTY.PNG)
 
+Enter the IP address on the system you want to connect to, make sure that the SSH protocol is checked, and click the open button to launch your session. If your network is able to establish a connection to the machine specified, you will be presented with a login prompt.
+
+Enter your user credentials for your account on the remote system and you should end up at a Bash prompt in your home directory.
+
+## Linux SSH Client
+
+If your remote system is running on Linux, there is already an SSH client installed by default named appropriately "ssh". To launch an SSH session, open a terminal and enter the following command.
+
+`#ssh (Remote IP Address)` 
+
 ### Group Project - creating user accounts and connecting via SSH
 
 User info1 - Hoang IP=172.31.83.182,  user=**hoang**, pw=**password1**
