@@ -50,11 +50,4 @@ To reset password
 
 2) command is `passwd`
 
-Group Project creating user accounts and connecting via SSH
-
-Phil
-
-Hoang
-
-Daklon - 172.31.83.133 rikki password2
 
