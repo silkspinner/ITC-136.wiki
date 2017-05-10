@@ -38,8 +38,6 @@ The file /etc/shadow (hidden) contains password info and optionally aging inform
 
 **(user):(encrypted password):(date of last pw change):(minimum pw age):(maximum pw age):(pw warning period):(pw inactivity period):(acct exp date):(reserved field)**
 
-User1 - pw=passuser1
-
 The command `su - user1` will change to the user1 credentials
 
 The command `sudo -l` will list the privileges for current user 
