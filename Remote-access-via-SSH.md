@@ -4,7 +4,7 @@
 
 If you are not lucky enough to have a truly awesome remote access device like the classic [ASR-33](https://en.wikipedia.org/wiki/Teletype_Model_33) teletype, then you will have to settle for a software substitute known as a **terminal emulator**. The SSH (Secure Shell) protocol provides a secure, encrypted method of communicating with a remote system using a terminal emulator client.
 
-* The first step in making an SSH connection is to make sure you have established a valid user account on the remote system.
+* ### The first step in making an SSH connection is to make sure you have established a valid user account on the remote system.
 
 ## How to add and manage users in Ubuntu
 
@@ -58,7 +58,7 @@ To reset password, become root, then command is `passwd`
 
 ## Launch SSH Client
 
-* Once you have established an account on the remote machine, launch your SSH terminal emulator software.
+* ### Once you have established an account on the remote machine, launch your SSH terminal emulator software.
 
 ### Windows SSH Client
 
