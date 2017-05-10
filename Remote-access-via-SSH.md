@@ -4,6 +4,8 @@
 
 If you are not lucky enough to have a truly awesome remote access device like the classic ASR33 teletype, then you will have to settle for a software substitute known as a **terminal emulator**. The SSH (Secure Shell) protocol provides a secure, encrypted method of communicating with a remote system using a terminal emulator client.
 
+The first step is to make sure you have a valid user account on the remote system.
+
 ## How to add and manage users in Ubuntu
 
 ### Adding a user in Ubuntu
@@ -52,8 +54,7 @@ To reset password
 
 become root, command is `passwd`
 
-
-
+Once you have established an account on the remote machine, you will need to have an SSH terminal emulator client.
 
 ## Windows SSH Client
 
@@ -74,7 +75,9 @@ If your remote system is running on Linux, there is already an SSH client instal
 `#ssh (Remote IP Address)`
 You will be presented with a login prompt, enter the credentials for your account on the remote system. You should end up at a Bash prompt in your home directory.
 
-### Group Project - creating user accounts and connecting via SSH
+### Group 4 Project - creating user accounts and connecting via SSH
+
+Our group was successful in establishing the required SSH connections. The connection information that I used is presented below along with screenshots of those sessions.
 
 User info1 - Hoang IP=172.31.83.182,  user=**hoang**, pw=**password1**
 
