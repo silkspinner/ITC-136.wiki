@@ -58,7 +58,7 @@ To reset password, become root, then command is `passwd`
 
 ## Launch SSH Client
 
-* Once you have established an account on the remote machine, launch your SSH client software.
+* Once you have established an account on the remote machine, launch your SSH terminal emulator software.
 
 ### Windows SSH Client
 
