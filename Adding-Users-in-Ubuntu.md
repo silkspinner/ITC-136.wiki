@@ -18,9 +18,9 @@ the command visudo allows edit of the etc/sudoers file
 
 etc/sudoers controls which users can have root level access
 
-`sudo su`
+`#sudo su`
 
-`visudo`
+`#visudo`
 
 Under User privilege section assign user privileges
 
