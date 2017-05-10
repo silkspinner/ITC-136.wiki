@@ -2,7 +2,7 @@
 
 ![](https://github.com/silkspinner/ITC-136/blob/master/images/asr33.png)
 
-If you are not lucky enough to have a truly awesome remote access device like the classic [ASR33](https://en.wikipedia.org/wiki/Teletype_Model_33) teletype, then you will have to settle for a software substitute known as a **terminal emulator**. The SSH (Secure Shell) protocol provides a secure, encrypted method of communicating with a remote system using a terminal emulator client.
+If you are not lucky enough to have a truly awesome remote access device like the classic [ASR-33](https://en.wikipedia.org/wiki/Teletype_Model_33) teletype, then you will have to settle for a software substitute known as a **terminal emulator**. The SSH (Secure Shell) protocol provides a secure, encrypted method of communicating with a remote system using a terminal emulator client.
 
 The first step is to make sure you have a valid user account on the remote system.
 
