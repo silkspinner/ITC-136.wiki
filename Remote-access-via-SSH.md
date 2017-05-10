@@ -80,7 +80,9 @@ If your remote system is running on Linux, there is already an SSH client instal
 
 You will be presented with a login prompt, enter the credentials for your account on the remote system. You should end up at a Bash prompt in your home directory.
 
-### Group 4 Project - creating user accounts and connecting via SSH
+___
+
+## Group 4 Project - creating user accounts and connecting via SSH
 
 Our group was successful in establishing the required SSH connections. The connection information that I used is presented below along with screenshots of those sessions.
 
