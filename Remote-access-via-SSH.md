@@ -2,14 +2,12 @@
 
 ![](https://github.com/silkspinner/ITC-136/blob/master/images/asr33.png)
 
+If you are not lucky enough to have a truly awesome remote access device like the classic ASR33 teletype, then you will have to settle for a terminal emulator. The SSH (Secure Shell) protocol provides a secure, encrypted method of communicating with a remote system.
+
+If you are operating on a Windows OS, a popular and free SSH client is PuTTY.  It is not installed on Windows by default, but it is free and can downloaded here - (PuTTY Download)[https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html]
 
 Group Project creating user accounts and connecting via SSH
 
-Phil
-
-Hoang
-
-Daklon - 172.31.83.133 rikki password2
 ### Group Project
 
 User info1 - Hoang IP=172.31.83.182,  user=**hoang**, pw=**password1**
