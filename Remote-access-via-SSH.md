@@ -10,7 +10,7 @@ The first step is to make sure you have a valid user account on the remote syste
 
 ### Adding a user in Ubuntu
 
-Since Ubuntu is a derivation of the Debian version of Linux you can take advantage of the **adduser** command.  The adduser command is a Perl script that wraps the standard Linux **useradd** and provides some helpful assistance in creating users.
+Since Ubuntu is a derivation of the Debian version of Linux you can take advantage of the **adduser** command.  The **adduser** command is a Perl script that wraps the standard Linux **useradd** and provides some helpful assistance in creating users.
 
 Of course to add users you will need to have root privileges. To add a normal user "shakti" in Ubuntu, including a /home/shakti directory, simply use this command:
 
