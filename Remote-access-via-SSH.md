@@ -24,7 +24,7 @@ The same thing can be accomplished using the standard Linux useradd command like
 
 the command visudo allows edit of the **/etc/sudoers** file
 
-etc/sudoers controls which users can have root level access
+**/etc/sudoers** controls which users can have root level access
 
 `#sudo su`
 
