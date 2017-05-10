@@ -12,6 +12,8 @@ Version Control Systems
 
 ## Thursday 5/4
 
+See [[]] for today's notes.
+
 ### Group Project
 
 User info1 - hoang user=**hoang**, pw=**password1**
