@@ -24,7 +24,7 @@ The same thing can be accomplished using the standard Linux useradd command like
 
 The command `visudo` allows edit of the `/etc/sudoers` file
 
-The **sudoers** file controls, which users can operate with root privileges.
+The **sudoers** file controls which users can operate with root privileges.
 
 `#sudo su`
 
