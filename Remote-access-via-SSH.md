@@ -20,7 +20,8 @@ Enter your user credentials for your account on the remote system and you should
 
 If your remote system is running on Linux, there is already an SSH client installed by default named appropriately "ssh". To launch an SSH session, open a terminal and enter the following command.
 
-`#ssh (Remote IP Address)` 
+`#ssh (Remote IP Address)`
+You will be presented with a login prompt, enter the credentials for your account on the remote system. You should end up at a Bash prompt in your home directory.
 
 ### Group Project - creating user accounts and connecting via SSH
 
