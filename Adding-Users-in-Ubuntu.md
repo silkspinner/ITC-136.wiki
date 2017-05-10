@@ -12,6 +12,7 @@ The same thing can be accomplished using the standard Linux useradd command like
 
 `#useradd -m shakti`
 
+### Setting user privileges
 
 the command visudo allows edit of the etc/sudoers file
 
