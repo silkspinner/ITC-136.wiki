@@ -56,11 +56,11 @@ The command `sudo -l` will list the privileges for current user
 
 To reset password, become root, then command is `passwd`
 
-### Launch SSH Client
+## Launch SSH Client
 
 * Once you have established an account on the remote machine, you will need to have an SSH terminal emulator client.
 
-## Windows SSH Client
+### Windows SSH Client
 
 If you are operating on a Windows OS, a popular and free SSH client is PuTTY.  It is not installed on Windows by default, but it is free and can downloaded here - [PuTTY Download](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
@@ -72,7 +72,7 @@ Enter the IP address on the system you want to connect to, make sure that the SS
 
 Enter your user credentials for your account on the remote system and you should end up at a Bash prompt in your home directory.
 
-## Linux SSH Client
+### Linux SSH Client
 
 If your remote system is running on Linux, there is already an SSH client installed by default named appropriately "ssh". To launch an SSH session, open a terminal and enter the following command.
 
