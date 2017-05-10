@@ -4,11 +4,15 @@
 
 If you are not lucky enough to have a truly awesome remote access device like the classic ASR33 teletype, then you will have to settle for a software substitute known as a **terminal emulator**. The SSH (Secure Shell) protocol provides a secure, encrypted method of communicating with a remote system using a terminal emulator client.
 
+## Windows SSH Client
+
 If you are operating on a Windows OS, a popular and free SSH client is PuTTY.  It is not installed on Windows by default, but it is free and can downloaded here - [PuTTY Download](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
-Group Project creating user accounts and connecting via SSH
+Once installed, launch the PuTTY executable and you will be presented with the initial configuration screen.
 
-### Group Project
+![](https://github.com/silkspinner/ITC-136/blob/master/images/PuTTY.PNG.png)
+
+### Group Project - creating user accounts and connecting via SSH
 
 User info1 - Hoang IP=172.31.83.182,  user=**hoang**, pw=**password1**
 
