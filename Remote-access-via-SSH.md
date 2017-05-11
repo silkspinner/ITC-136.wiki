@@ -6,7 +6,7 @@ If you are not lucky enough to have a truly awesome remote access device like th
 
 * ### The first step in making an SSH connection is to make sure you have established a valid user account on the remote system.
 
-```See this page [[Adding Users in Ubuntu]]
+```See this page [[Adding Users in Ubuntu]]```
 
 ## Launch SSH Client
 
