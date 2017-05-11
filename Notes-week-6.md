@@ -50,13 +50,12 @@ There exist two different group creation and managment philosophies
 
 ## Thursday 5/11
 
-in directory ~/.ssh
-file known_hosts contains hashed keys from hosts to which you have connected
+file ~/.ssh/known_hosts contains hashed keys from hosts to which you have connected
 
+escalation of permissions or privilege escalation
+an example is "sudo su" when you go from user to root
 
-
-
-
+root UID=0
 
 
 
