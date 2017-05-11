@@ -8,9 +8,7 @@
 
 4. To force a logout of the user first use __who -u__ to determine their PID, then use __sudo kill PID__
 
-5. On a Debian derived version of Linux, including Ubuntu, the easiest way to remove a user and their home directory is the command __deluser (username)__
-
-For standard Linux systems use the command __sudo userdel (username)__ to remove the user, and __sudo rm -r /home/username__
+5. On a Debian derived version of Linux, including Ubuntu, the easiest way to remove a user and their home directory is the command __deluser (username)__. For standard Linux systems use the command __sudo userdel (username)__ to remove the user, and __sudo rm -r /home/username__.
 
 6. Use the command __who -u__ to determine the UID of the user, then use __pkill -u UID__ to kill the processes belonging to that user.
 
