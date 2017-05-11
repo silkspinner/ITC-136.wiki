@@ -48,6 +48,14 @@ There exist two different group creation and managment philosophies
 
 *User - Users should be able to control their own filespace. Every user gets their own group when created, and can add or subtract users from that group. Ubuntu uses User philosophy for groups.
 
+## Thursday 5/11
+
+in directory ~/.ssh
+file known_hosts contains hashed keys from hosts to which you have connected
+
+
+
+
 
 
 
