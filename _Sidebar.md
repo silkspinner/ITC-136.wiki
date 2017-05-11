@@ -10,7 +10,7 @@
 
 [[MIT Software License]]
 
-[[Configure SSH Server]]
+[[Install SSH Server]]
 
 [[Adding Users in Ubuntu]]
 
