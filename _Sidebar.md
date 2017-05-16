@@ -15,3 +15,7 @@
 [[Adding Users in Ubuntu]]
 
 [[Remote access via SSH]]
+
+[[User Administration]]
+
+[[VIM Cheatsheet]]
