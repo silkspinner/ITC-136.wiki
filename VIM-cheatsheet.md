@@ -6,7 +6,7 @@ Launch vim with the command `#vim (filename)`
 
 To go from Insert mode to Command mode `Esc`
 
-To go to Insert mode from Command mode `I`
+To go to Insert mode from Command mode `i`
 
 start most important commands with `:`
 
