@@ -1,6 +1,6 @@
 
 
-Launch vim with the command '#vim (filename)'
+Launch vim with the command `#vim (filename)`
 
 ### Insert/Command Mode
 
