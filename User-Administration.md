@@ -32,10 +32,10 @@ To have a file (or files) added to a new user's home directory, (as root) add th
 
 ### 8. How to have a particular script run when a certain user logs in :question: 
 
-Edit the .profile file in that users home directory, add the command to run the desired script at the bottom of that file.
+Edit the __.profile__ file in that users __~/home__ directory, add the command to run the desired script at the bottom of that file.
 
-The folder /etc/profile.d applies scripts to all users
-The file ~/.profile is execute every time that user is loaded
-The file /etc/skel/.profile is the script "template" used for new users
+The folder __/etc/profile.d__ applies scripts to all users
+The file __~/.profile__ is execute every time that user is loaded
+The file __/etc/skel/.profile__ is the script "template" used for new users
 
 
