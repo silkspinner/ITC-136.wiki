@@ -13,7 +13,7 @@ start most important commands with `:`
 
 ### Line oriented commands
 
-How to go to a linenumber `:(linenumber)
+How to go to a linenumber `:(linenumber)`
 
 
 How to go to the end of the line `$ (end may work)`
