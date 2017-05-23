@@ -56,3 +56,12 @@ Search for specific text `/(search phrase)`
 
 find next after search `n`
 
+:boom: vi commands are similar to vim
+
+i to get to insert mode from command
+
+delete with dd
+
+shift-u to undo
+
+
