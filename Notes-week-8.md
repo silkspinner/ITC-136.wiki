@@ -100,6 +100,32 @@ this will overwrite myfile.txt if it exists
 
 `#(some command) | (some other command) | (still another command)`
 
+### Commandline colors
+
+* To support colors add __"-en"__ to echo command
+
+The color change prefix is __"\e[3xm"__ where x is replaced by the color numbers that follow
+
+0. Black
+
+1. Red
+
+2. Green
+
+3. Brown/yellow
+
+4. Blue
+
+5. Purple
+
+6. Cyan
+
+7. Light grey/white
+
+9. Default
+
+Always reset to system colors with this __"\e[0m"__ 
+
 
 
 
