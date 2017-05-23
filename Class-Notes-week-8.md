@@ -9,7 +9,7 @@ To show file system free space
 
 To show file system useage
 
-'du -h'
+`du -h`
 
 ### Variables
 
