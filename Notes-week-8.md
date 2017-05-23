@@ -15,6 +15,27 @@ To show file system useage
 
 To display amount of free and used memory in the system
 
+### command line colors
+
+0. Black
+
+1. Red
+
+2. Green
+
+3. Brown/Yellow
+
+4. Blue
+
+5. Purple
+
+6. Cyan
+
+7. Light grey/white
+
+9. Default
+ 
+
 `free -mh`
 
 ### Variables
