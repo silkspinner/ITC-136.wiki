@@ -11,6 +11,12 @@ To show file system useage
 
 `du -h`
 
+### Free
+
+To display amount of free and used memory in the system
+
+`free -mh`
+
 ### Variables
 
 Variables store information, in Linux like other environments.
@@ -38,3 +44,24 @@ Variables store information, in Linux like other environments.
 `PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin`
 
 `DESKTOP_SESSION=plasma`
+
+---
+
+Set __diskused__ to the percentage of hard-disk space left
+
+`diskused=$( df -h | grep "/dev/sda1" | awk '{print $5}' )`
+
+Set __memfree__ to the amount of free system memory
+
+`memfree=$( free -mh | grep Mem: | awk '{print $7}' )`
+
+Set __connections__ to be list of tcp connections
+
+`connections=$(netstat | grep tcp)`
+
+Set __users__ to be list of everyone logged on
+
+`users=$( who )`
+
+
+
