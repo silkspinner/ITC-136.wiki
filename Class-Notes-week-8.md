@@ -23,7 +23,7 @@ Variables store information, in Linux like other environments.
 
 *System variables are uppercased by convention
 
-Useful system variables
+###Useful system variables
 
 'TERM=xterm`
 
