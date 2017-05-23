@@ -25,7 +25,7 @@ Variables store information, in Linux like other environments.
 
 ###Useful system variables
 
-'TERM=xterm`
+`TERM=xterm`
 
 `USER=silkspinner`
 
