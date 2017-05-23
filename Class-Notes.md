@@ -26,3 +26,9 @@ Instructor: Nicole.Bade@seattlecolleges.edu office:3175c
 
 [[Notes week 6]]
  * 5/9 - Users and Groups, review SSH configuration, lab to complete Group SSH project
+
+[[Notes week 7]]
+
+[[Notes week 8]]
+ * 5/23 - Scripting, Variables, PATH
+
