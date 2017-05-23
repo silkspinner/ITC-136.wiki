@@ -63,5 +63,23 @@ Set __users__ to be list of everyone logged on
 
 `users=$( who )`
 
+### redirects and pipes
+
+* To send output of commands to a file use >
+
+`#(some command) > myfile.txt`
+
+this will overwrite myfile.txt if it exists
+
+* To append the output of commands to a file use >>
+
+`#(some command) >> myfile.txt`
+
+* To send the output of commands to other commands use the pipe |
+
+`#(some command) | (some other command) | (still another command)`
+
+
+
 
 
