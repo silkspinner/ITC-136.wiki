@@ -126,6 +126,23 @@ The color change prefix is __"\e[3xm"__ where x is replaced by the color numbers
 
 Always reset to system colors with this __"\e[0m"__ 
 
+## Thursday 5/25
+
+Open book/notes practical final starting Thursday of week 10
+
+Linux work is either desktop or server, do server
+
+* Certificates
+
+Linux+ Redhat certificates have value
+
+In general certificates are mostly for HR, to get you an interview
+
+Good idea to acquire "a couple" entry level certifications, then make employers pay for others
+
+
+
+ 
 
 
 
