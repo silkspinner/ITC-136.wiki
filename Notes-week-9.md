@@ -8,14 +8,27 @@ Scripts can be divided in to 2 groups
 
 The later are required when the user has information that is not stored in the computer.
 
-"If" conditional for  scripting
+## Scripting structures
 
-```if [test]; then
+__"If"__ conditional for  scripting
+
+```
+if [test]; then
    (true clause)
+elif [test]; then
+   (elif clause)
 else
    (false clause)
-fi```
+fi
+```
 
+__For__ loop
 
+```
+For $user in $(cat /etc/password); do
+   (for loop clause)
+   usermod -L L $user
+done
+```
 
 
