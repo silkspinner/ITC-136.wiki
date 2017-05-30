@@ -31,4 +31,26 @@ For $user in $(cat /etc/password); do
 done
 ```
 
+## Git commands
+
+`git clone (repo url)` Command to clone a remote Github repository
+
+`git status` show the current file system state versus the git repo branch
+
+`git add *` add all changed files to the git staging area
+
+`git commit -m "commit eomment goes here"` commit change set to local repo
+
+`git push origin master` upload all changes in local git repo to github
+
+`git pull origin master` download all changes from github repo to local repo
+
+---
+## Assignment notes for scripting writeup __Create Script and desktop icon__
+
+to make the script executable as a command put in the path, (As Root) put in /usr/local/bin
+
+To make .desktop file show up as an icon in your application menu in Unity, copy it (As Root) to /usr/share/applications
+
+
 
