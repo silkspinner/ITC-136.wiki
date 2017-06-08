@@ -6,7 +6,13 @@ This lab will involve the creation of a "stats" script file which will gather an
 
 location: /usr/local/bin
 
+Edit file in vim
+
 `#vim stats` 
+
+Set to be executable
+
+`chmod +x stats`
 
 Contents for stats script shown below with copious comments
 
@@ -40,27 +46,44 @@ echo -en "\e[1;107;90m *** Important System Stats Snapshot ***\e[0m\n
 \e[1;49;35m$users\e[0m\n\n
 \e[1;107;90m Open Internet Connections\e[0m\n 
 \e[1;49;93m$connections\e[0m\n
-"```
+"
+```
+### Output from stats script looks like this
 
----
+![](https://github.com/silkspinner/ITC-136/blob/master/images/stats.PNG)
 
-## stats.desktop
+
+### 2. Create stats.desktop launcher file
 
 * location /usr/share/applications
 
----
+Edit file in vim
+
+`#vim stats.desktop` 
+
+Set to be executable
+
+`chmod +x stats.desktop`
+
+Contents for stats.desktop file shown below
 
 ```[Desktop Entry]
 Version=0.1
 Name=Stats
 Comment=generated program
 Exec=/usr/bin/gnome-terminal -e "bash -c '/usr/local/bin/stats; bash'"
-Icon=/home/silkspinner/Desktop/tux-nemo.png
+Icon=/usr/share/icons/tux-nemo.png
 Terminal=false
 Type=Application
 Categories=Utility;Application;```
 
-## tux-nemo.png
+### 3. Download and icon image for launcher
 
-location: /usr/share/icons or /home/silkspinner/Desktop
+In this case I have chosen an icon image named tux-nemo.png to represent my stats launcher.
+
+![Stats launcher Icon](https://github.com/silkspinner/ITC-136/blob/master/images/tux-nemo.png)
+
+Download and install this file at the location specified in the stats.desktop configuration, /usr/share/icons
+
+At this point the stats script can be launched by executing the stats.desktop launcher file.
 
