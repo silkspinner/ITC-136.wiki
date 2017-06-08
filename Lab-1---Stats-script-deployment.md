@@ -1,10 +1,14 @@
+# Scripting Lab 1
 
+This lab will involve the creation of a "stats" script file which will gather and display some important metrics regarding the system.  Once the stats script is working properly it should be have an associated .desktop file created so stats can be launched from an icon.  Lastly we will add a .png icon file that will provide the image used for our launcher icon.
 
-## stats script
+### 1. Create stats script
 
 location: /usr/local/bin
 
----
+`#vim stats` 
+
+Contents for stats script shown below with copious comments
 
 ```#!/bin/bash
 # script to gather and report important system statistics
@@ -12,15 +16,22 @@ location: /usr/local/bin
 
 clear
 
-# use the df command to show information about usage of disk resources
-# grep the results for 
+# To populate $diskused, use the df command to show information about usage of disk resources
+#    grep the results for "dev/sda1" which is the main hard disk drive
+#    use awk to pull the 5th column which is the percentage disk space used
 diskused=$( df -h | grep "/dev/sda1" | awk '{print $5}' )
 
+# To populate $memfree, use the free command to show human readable variant of memory usage
+#    grep the results for "Mem:" which represents the main system memory
+#    use awk to pull the 7th column which is the memory available in Giga Bytes
 memfree=$( free -mh | grep Mem: | awk '{print $7}' )
 
-connections=$( netstat | grep tcp )
-
+# To populate $users, use the who command to everyone that is currently logged in.
 users=$( who )
+
+# To populate $connections, use the netstat command to show network connections
+#    grep the results for "tcp" to filter for just Internet connections
+connections=$( netstat | grep tcp )
 
 echo -en "\e[1;107;90m *** Important System Stats Snapshot ***\e[0m\n
           \e[1;49;32m     Disk Used: $diskused\e[0m\n
@@ -31,13 +42,13 @@ echo -en "\e[1;107;90m *** Important System Stats Snapshot ***\e[0m\n
 \e[1;49;93m$connections\e[0m\n
 "```
 
-===
+---
 
 ## stats.desktop
 
 * location /usr/share/applications
 
-===
+---
 
 ```[Desktop Entry]
 Version=0.1
