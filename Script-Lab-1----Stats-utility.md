@@ -17,6 +17,7 @@ Once complete, set __stats__ be executable
 Contents for stats script shown below with copious comments
 
 ```#!/bin/bash
+#!/bin/bash
 # script to gather and report important system statistics
 #
 
