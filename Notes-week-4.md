@@ -21,6 +21,8 @@ Dpkg - package format for Debian flavers
 
 Rpm - package format Redhat & Suse
 
+TO search for a package use apt-cache search (pkg name)
+
 Perl and Python are the duct tape that holds the internet together.
 
 C & C++ are compiled languages, C++ is object oriented version of C, 
