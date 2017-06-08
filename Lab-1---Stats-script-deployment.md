@@ -4,13 +4,16 @@
 
 location: /usr/local/bin
 
-===
+---
+
 ```#!/bin/bash
 # script to gather and report important system statistics
 #
 
 clear
 
+# use the df command to show information about usage of disk resources
+# grep the results for 
 diskused=$( df -h | grep "/dev/sda1" | awk '{print $5}' )
 
 memfree=$( free -mh | grep Mem: | awk '{print $7}' )
