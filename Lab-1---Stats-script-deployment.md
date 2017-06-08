@@ -10,7 +10,7 @@ Edit file in vim
 
 `#vim stats` 
 
-Set to be executable
+Once complete, set stats be executable
 
 `chmod +x stats`
 
@@ -61,7 +61,7 @@ Edit file in vim
 
 `#vim stats.desktop` 
 
-Set to be executable
+Once complete, set stats.desktop to be executable
 
 `chmod +x stats.desktop`
 
@@ -86,4 +86,12 @@ In this case I have chosen an icon image named tux-nemo.png to represent my stat
 Download and install this file at the location specified in the stats.desktop configuration, /usr/share/icons
 
 At this point the stats script can be launched by executing the stats.desktop launcher file.
+
+### 4. Add icon to desktop (optional)
+
+If you want a stats launcher on your desktop, copy the stat.desktop to your desktop.
+
+`cp /usr/share/applications/stat.desktop ~/Desktop`
+
+Now an image of your launcher icon should appear on the Desktop,  double-click to launch stats script.
 
