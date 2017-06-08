@@ -40,6 +40,8 @@ Command line work today, booting KDE
 
 ******top****** - shows resource consumption in total and by process
 
+******last****** - shows last logins
+
 ******lsof****** - Lists open files, "-i :80" to list processes listening to port 80
 
 ******whereis (processname)****** - shows the file locations for the processes related files, starting with the execuatble
