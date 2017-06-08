@@ -10,7 +10,7 @@ Edit file in vim
 
 `#vim stats` 
 
-Once complete, set stats be executable
+Once complete, set __stats__ be executable
 
 `chmod +x stats`
 
@@ -61,7 +61,7 @@ Edit file in vim
 
 `#vim stats.desktop` 
 
-Once complete, set stats.desktop to be executable
+Once complete, set __stats.desktop__ to be executable
 
 `chmod +x stats.desktop`
 
@@ -79,7 +79,7 @@ Categories=Utility;Application;```
 
 ### 3. Download and icon image for launcher
 
-In this case I have chosen an icon image named tux-nemo.png to represent my stats launcher.
+In this case I have chosen an icon image named __tux-nemo.png__ to represent my stats launcher.
 
 ![Stats launcher Icon](https://github.com/silkspinner/ITC-136/blob/master/images/tux-nemo.png)
 
