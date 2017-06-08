@@ -8,11 +8,11 @@ location: /usr/local/bin
 
 Edit file in vim
 
-`#vim stats` 
+`#vim /usr/local/bin/stats` 
 
 Once complete, set __stats__ be executable
 
-`chmod +x stats`
+`chmod +x /usr/local/bin/stats`
 
 Contents for stats script shown below with copious comments
 
@@ -59,11 +59,11 @@ echo -en "\e[1;107;90m *** Important System Stats Snapshot ***\e[0m\n
 
 Edit file in vim
 
-`#vim stats.desktop` 
+`#vim /usr/share/applications/stats.desktop` 
 
 Once complete, set __stats.desktop__ to be executable
 
-`chmod +x stats.desktop`
+`chmod +x /usr/share/applications/stats.desktop`
 
 Contents for stats.desktop file shown below
 
@@ -75,7 +75,8 @@ Exec=/usr/bin/gnome-terminal -e "bash -c '/usr/local/bin/stats; bash'"
 Icon=/usr/share/icons/tux-nemo.png
 Terminal=false
 Type=Application
-Categories=Utility;Application;```
+Categories=Utility;Application;
+```
 
 ### 3. Download and icon image for launcher
 
