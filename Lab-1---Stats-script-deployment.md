@@ -2,6 +2,8 @@
 
 ## stats script
 
+location: /usr/local/bin
+
 ===
 ```#!/bin/bash
 # script to gather and report important system statistics
@@ -43,3 +45,8 @@ Icon=/home/silkspinner/Desktop/tux-nemo.png
 Terminal=false
 Type=Application
 Categories=Utility;Application;```
+
+## tux-nemo.png
+
+location: /usr/share/icons or /home/silkspinner/Desktop
+
