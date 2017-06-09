@@ -93,7 +93,7 @@ At this point the stats script can be launched by executing the stats.desktop la
 
 If you want a stats launcher on your desktop, copy the stat.desktop to your desktop.
 
-`cp /usr/share/applications/stat.desktop ~/Desktop`
+`cp /usr/share/applications/stats.desktop ~/Desktop`
 
 Now an image of your launcher icon should appear on the Desktop,  double-click to launch stats script.
 
