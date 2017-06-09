@@ -30,5 +30,12 @@ Instructor: Nicole.Bade@seattlecolleges.edu office:3175c
 [Notes week 7](VIM cheatsheet)
 
 [[Notes week 8]]
- * 5/23 - Scripting, Variables, PATH
+ * 5/23 - Scripting, Variables, PATH, redirects and pipes
+ * 5/25 - Certificates
+
+[[Notes week 9]]
+ * 5/30 - Scripting, If else and For loops, Git commands
+
+[[Notes week 10]]
+ * 6/6 - File systems, System Folders
 
