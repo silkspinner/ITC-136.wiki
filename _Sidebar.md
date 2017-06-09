@@ -18,4 +18,8 @@
 
 [[User Administration]]
 
+[[MIT Software License]]
+
 [[VIM Cheatsheet]]
+
+[[Script Lab 1 Stats utility]]
